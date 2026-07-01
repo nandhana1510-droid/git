@@ -1,0 +1,1 @@
+console.log("Welcomw to git course")
